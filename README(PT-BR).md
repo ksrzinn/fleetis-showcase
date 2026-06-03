@@ -18,7 +18,7 @@ Uma transportadora costuma rodar em três planilhas desconectadas e na memória 
 
 ## 🔗 Demo
 
-**[demo.fleetis.com.br](https://demo.fleetis.com.br)** &nbsp;<!-- TODO: trocar pela URL real da demo -->
+**[demo.fleetis.com.br](https://demo.fleetis.com.br)** &nbsp;
 
 Três logins seedados, **um por cargo** — entra com cada um pra ver as permissões mudando em tempo real. Isso é o RBAC funcionando, não um mockup:
 
@@ -34,15 +34,13 @@ Três logins seedados, **um por cargo** — entra com cada um pra ver as permiss
 
 ## 📸 Screenshots
 
-<!-- TODO: substituir pelos prints reais. Sugestão: dashboard, lista de fretes, contas a receber, e a mesma tela vista por dois cargos diferentes (prova visual do RBAC). -->
-
 | Dashboard | Gestão de fretes |
 |-----------|------------------|
-| ![Dashboard]() | ![Fretes](docs/screenshots/freights.png) |
+| ![Dashboard](fleetisDashboard.png) | ![Fretes](fleetisFreight.png) |
 
 | Contas a receber | Relatório de lucro por veículo |
 |------------------|--------------------------------|
-| ![Contas a receber](docs/screenshots/receivables.png) | ![Relatório](docs/screenshots/report.png) |
+| ![Contas a receber](fleetisPayments.png) | ![Relatório](fleetisRelatorios.png) |
 
 ---
 
@@ -82,7 +80,7 @@ As partes de que mais me orgulho, e o motivo de isso existir como showcase:
 
 ## Por que o código é privado
 
-O Fleetis é um projeto que pessoas reais usam. Manter o código privado é uma decisão de produto, não de portfólio — este repositório existe pra documentar a engenharia por trás dele. Tenho prazer em fazer um walkthrough do código numa entrevista.
+O Fleetis não é uma demo de portfólio — estou construindo ele como um produto de verdade, que eu acredito ter potencial real num mercado que conheço bem. O código fica privado por escolha, não porque tem algo a esconder. A demo acima prova que ele roda; este repositório documenta como ele é feito. Tenho prazer em fazer um walkthrough do código, ou de qualquer parte dele, numa entrevista.
 
 ---
 
