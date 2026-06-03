@@ -1,6 +1,6 @@
 # Fleetis
 
-**English** | [Português](README.pt-BR.md)
+**English** | [Português](README(PT-BR).md)
 
 > Multi-tenant SaaS for freight & fleet management, built for Brazilian trucking companies.
 
