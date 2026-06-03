@@ -38,7 +38,7 @@ Três logins seedados, **um por cargo** — entra com cada um pra ver as permiss
 
 | Dashboard | Gestão de fretes |
 |-----------|------------------|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Fretes](docs/screenshots/freights.png) |
+| ![Dashboard]() | ![Fretes](docs/screenshots/freights.png) |
 
 | Contas a receber | Relatório de lucro por veículo |
 |------------------|--------------------------------|
@@ -82,15 +82,15 @@ As partes de que mais me orgulho, e o motivo de isso existir como showcase:
 
 ## Por que o código é privado
 
-O Fleetis é um produto que estou construindo ativamente, mirando um mercado real ao qual tenho acesso direto pelo setor de transporte. Manter o código privado é uma decisão de produto, não de portfólio — este repositório existe pra documentar a engenharia por trás dele. Tenho prazer em fazer um walkthrough do código numa entrevista.
+O Fleetis é um projeto que pessoas reais usam. Manter o código privado é uma decisão de produto, não de portfólio — este repositório existe pra documentar a engenharia por trás dele. Tenho prazer em fazer um walkthrough do código numa entrevista.
 
 ---
 
 ## Sobre
 
-Feito e mantido pelo **Arthur** — desenvolvedor full-stack com background em logística (rastreamento de rotas e documentos fiscais como CT-e / MDF-e), caminhando de júnior pra pleno. O Fleetis é onde eu assumo a coisa inteira de ponta a ponta: modelagem do domínio, arquitetura multi-tenant, segurança e deploy.
+Feito e mantido pelo **Arthur Franca** — desenvolvedor full-stack com background em logística. O Fleetis é onde eu assumo a coisa inteira de ponta a ponta: modelagem do domínio, arquitetura multi-tenant, segurança e deploy.
 
 - GitHub: [@ksrzinn](https://github.com/ksrzinn)
-- LinkedIn: <!-- TODO: seu link -->
+- LinkedIn: [@francaarth](https://www.linkedin.com/in/francaarth)
 
 Feedback é muito bem-vindo — abre uma issue ou me chama.
