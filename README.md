@@ -1,5 +1,7 @@
 # Fleetis
 
+**English** | [Português](README.pt-BR.md)
+
 > Multi-tenant SaaS for freight & fleet management, built for Brazilian trucking companies.
 
 ![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?logo=laravel&logoColor=white)
