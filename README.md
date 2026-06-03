@@ -18,7 +18,7 @@ A trucking company usually runs on three disconnected spreadsheets and the owner
 
 ## 🔗 Live demo
 
-**[demo.fleetis.com.br](https://demo.fleetis.com.br)** &nbsp;<!-- TODO: trocar pela URL real da demo -->
+**[demo.fleetis.com.br](https://demo.fleetis.com.br)** &nbsp;
 
 Three seeded accounts, **one per role** — log in with each one to watch the permissions change in real time. This is the RBAC working, not a mockup:
 
@@ -38,11 +38,11 @@ Three seeded accounts, **one per role** — log in with each one to watch the pe
 
 | Dashboard | Freight management |
 |-----------|--------------------|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Freights](docs/screenshots/freights.png) |
+| ![Dashboard](fleetisDashboard.png) | ![Freights](fleetisFreight.png) |
 
 | Accounts receivable | Vehicle profit report |
 |---------------------|-----------------------|
-| ![Receivables](docs/screenshots/receivables.png) | ![Report](docs/screenshots/report.png) |
+| ![Receivables](fleetisPayments.png) | ![Report](fleetisRelatorios.png) |
 
 ---
 
@@ -82,15 +82,15 @@ The parts I'm most proud of, and the reason this exists as a showcase:
 
 ## Why the source is private
 
-Fleetis is a product I'm actively building, aimed at a real market I have direct access to through the freight sector. Keeping the source private is a product decision, not a portfolio one — this repository is here to document the engineering behind it. I'm happy to walk through the actual codebase in an interview.
+Fleetis isn't a portfolio demo — I'm building it as a real product, one I believe has real potential in a market I know well. The code stays private by choice, not because there's anything to hide. The live demo above proves it runs; this repo documents how it's built. Happy to walk through the actual codebase, or any part of it, in an interview.
 
 ---
 
 ## About
 
-Built and maintained by **Arthur** — full-stack developer with a logistics background (route tracking and fiscal documents like CT-e / MDF-e), moving from junior toward mid-level. Fleetis is where I get to own the whole thing end to end: domain modeling, multi-tenant architecture, security and deploy.
+Built and maintained by **Arthur Fortes** — full-stack developer with a logistics background. Fleetis is where I get to own the whole thing end to end: domain modeling, multi-tenant architecture, security and deploy.
 
 - GitHub: [@ksrzinn](https://github.com/ksrzinn)
-- LinkedIn: <!-- TODO: seu link -->
+- LinkedIn: [francaarth](https://www.linkedin.com/in/francaarth)
 
 Feedback is genuinely welcome — open an issue or reach out.
